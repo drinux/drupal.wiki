@@ -1,6 +1,6 @@
 Welcome to the drupal Drinux wiki!
 
-- **Drupal 8**
+- [Drupal 8](https://github.com/drinux/drupal/wiki/Drupal-8)
 
 Section containing info about Drupal 8
 
