@@ -12,6 +12,10 @@ Permite crear Links en el editor cargando lista de Nodos y otros... habrá que p
 
 Cuando tu batch se muere y necesitas limpiarlo
 
+- [clientside_validation](https://www.drupal.org/project/clientside_validation)
+
+validación de campos de formularios
+
 ### List of themes
 
 
