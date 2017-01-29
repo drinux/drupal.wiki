@@ -16,7 +16,12 @@ Cuando tu batch se muere y necesitas limpiarlo
 
 validación de campos de formularios
 
+- [simplify](https://www.drupal.org/project/simplify)
+
+solo trabaja por 8.1 pero es prometedor
+
 ### List of themes
+
 
 
 
